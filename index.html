@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backup Pessoal</title>
+<meta name="description" content="Aplicativo de uso pessoal que guarda arquivos do próprio dono no Google Drive dele.">
+<style>
+:root { color-scheme: light dark; --fundo: #fbfbf9; --texto: #22272b; --suave: #5b656d; --linha: #dcdfdd; --link: #0b5f7a; }
+@media (prefers-color-scheme: dark) { :root { --fundo: #15191c; --texto: #e6e9ea; --suave: #a3adb3; --linha: #333a3f; --link: #7cc7de; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main, footer { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem; }
+main { padding-top: 3.5rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .75rem; text-wrap: balance; }
+h2 { font-size: 1.2rem; line-height: 1.35; margin: 2.25rem 0 .5rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .35rem; }
+.data, footer { color: var(--suave); font-size: .95rem; }
+a { color: var(--link); text-underline-offset: .15em; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+footer { margin-top: 3rem; padding-top: 1.25rem; padding-bottom: 3rem; }
+footer p { border-top: 1px solid var(--linha); padding-top: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Backup Pessoal</h1>
+<p>Este é um aplicativo de uso pessoal. Ele copia arquivos do computador do dono para o Google Drive do próprio dono.</p>
+
+<h2>O que ele faz</h2>
+<ul>
+<li>Envia arquivos para uma pasta criada por ele no Google Drive.</li>
+<li>Confere se cada arquivo chegou completo.</li>
+<li>Apaga do Google Drive os arquivos que ele mesmo enviou, quando vence o prazo escolhido pelo dono.</li>
+</ul>
+
+<h2>O que ele acessa</h2>
+<p>O aplicativo pede ao Google uma única permissão, <code>drive.file</code>. Com ela, só alcança os arquivos e pastas que ele mesmo criou. Os demais arquivos do Google Drive ficam fora do alcance dele.</p>
+
+<h2>Quem pode usar</h2>
+<p>Somente o dono. O aplicativo não é oferecido ao público, não tem cadastro e não é vendido.</p>
+
+<p>Leia a <a href="privacidade.html">política de privacidade</a>.</p>
+</main>
+<footer><p>Projeto pessoal, sem vínculo com o Google. O envio usa o programa de código aberto <a href="https://rclone.org/">rclone</a>.</p></footer>
+</body>
+</html>
